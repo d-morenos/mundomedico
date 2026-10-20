@@ -4,7 +4,7 @@ import { Calendar, Accessibility, Heart, MapPin } from "lucide-react";
 const features = [
   {
     icon: Calendar,
-    title: "Desde 2010 en Colina",
+    title: "Llevamos atendiendo desde 2011",
     description: "Más de 15 años de experiencia atendiendo a familias de la comuna con compromiso y cercanía.",
   },
   {
@@ -38,7 +38,7 @@ const WhyUsSection = () => {
             ¿Por qué elegirnos?
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto text-pretty">
-            Desde 2010 cuidando a Colina. Espacio 100% accesible y seguro para todos.
+            Llevamos atendiendo desde 2011. Espacio 100% accesible y seguro para todos.
           </p>
         </motion.div>
 

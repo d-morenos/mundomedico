@@ -46,7 +46,7 @@ Radiología Dental: (Destacar que cuentan con este servicio en el mismo lugar, l
 
 Por qué elegirnos (Diferenciadores)
 
-Experiencia: Operando desde el 24 de octubre de 2010.
+Experiencia: Llevamos atendiendo desde el 24 de octubre de 2011.
 
 Accesibilidad Total: Instalaciones diseñadas para personas en silla de ruedas (entrada, espacio y sanitarios).
 
