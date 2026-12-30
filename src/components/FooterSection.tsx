@@ -110,7 +110,7 @@ const FooterSection = () => {
 
         <div className="mt-12 pt-6 border-t border-primary-foreground/10 text-center">
           <p className="text-primary-foreground/50 text-sm">
-            © {new Date().getFullYear()} Clínica Dental Mundo Médico · Llevamos atendiendo en Colina desde 2011 · Todos los derechos reservados.
+            © {new Date().getFullYear()} Clínica Dental Mundo Médico · Llevamos atendiendo en Colina desde 2011
           </p>
         </div>
       </div>
