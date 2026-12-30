@@ -43,7 +43,7 @@ const FooterSection = () => {
                   <p className="text-primary-foreground/70 text-sm tabular-nums lg:whitespace-nowrap">
                     <a
                       href="tel:+56963343550"
-                      className="underline-offset-4 transition-colors hover:text-primary hover:underline"
+                      className="text-primary underline underline-offset-4 transition-opacity hover:opacity-80 active:opacity-70"
                     >
                       9 6334 3550
                     </a>
