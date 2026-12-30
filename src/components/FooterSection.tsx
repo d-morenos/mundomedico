@@ -42,10 +42,10 @@ const FooterSection = () => {
                   <p className="font-medium">Teléfono</p>
                   <p className="text-primary-foreground/70 text-sm tabular-nums lg:whitespace-nowrap">
                     <a
-                      href="tel:964453550"
+                      href="tel:963343550"
                       className="text-primary underline underline-offset-4 transition-opacity hover:opacity-80 active:opacity-70"
                     >
-                      9 6445 3550
+                      9 6334 3550
                     </a>
                   </p>
                 </div>
