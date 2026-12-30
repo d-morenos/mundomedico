@@ -39,14 +39,13 @@ const FooterSection = () => {
               <div className="flex flex-col md:flex-row items-center md:items-start gap-1 md:gap-3 text-center md:text-left">
                 <Phone size={20} strokeWidth={1.5} className="text-primary md:mt-0.5 shrink-0" />
                 <div>
-                  <p className="font-medium">Teléfonos</p>
+                  <p className="font-medium">Teléfono</p>
                   <p className="text-primary-foreground/70 text-sm tabular-nums lg:whitespace-nowrap">
-                    <span className="md:block lg:inline">WhatsApp:</span>
                     <a
                       href="tel:+56963343550"
-                      className="md:block lg:inline lg:ml-1 underline-offset-4 transition-colors hover:text-primary hover:underline"
+                      className="underline-offset-4 transition-colors hover:text-primary hover:underline"
                     >
-                      +56 9 6334 3550
+                      9 6334 3550
                     </a>
                   </p>
                 </div>
