@@ -36,20 +36,24 @@ const FooterSection = () => {
                 </div>
               </div>
 
-              <div className="flex flex-col md:flex-row items-center md:items-start gap-1 md:gap-3 text-center md:text-left">
+              <a
+                href="tel:963343550"
+                aria-label="Llamar al 9 6334 3550"
+                title="Llamar desde el teléfono"
+                className="flex flex-col md:flex-row items-center md:items-start gap-1 md:gap-3 text-center md:text-left rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary"
+              >
                 <Phone size={20} strokeWidth={1.5} className="text-primary md:mt-0.5 shrink-0" />
                 <div>
                   <p className="font-medium">Teléfono</p>
                   <p className="text-primary-foreground/70 text-sm tabular-nums lg:whitespace-nowrap">
-                    <a
-                      href="tel:963343550"
+                    <span
                       className="text-primary underline underline-offset-4 transition-opacity hover:opacity-80 active:opacity-70"
                     >
                       9 6334 3550
-                    </a>
+                    </span>
                   </p>
                 </div>
-              </div>
+              </a>
 
               <div className="flex flex-col md:flex-row items-center md:items-start gap-1 md:gap-3 text-center md:text-left">
                 <Coffee size={20} strokeWidth={1.5} className="text-primary md:mt-0.5 shrink-0" />
